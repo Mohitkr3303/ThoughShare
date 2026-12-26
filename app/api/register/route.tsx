@@ -13,7 +13,7 @@ export async function POST(request: NextRequest) {
         status: false,
         message: "All Fields is required",
       },{
-        status: 401
+        status: 401 
       });
 
     const existedUser = await prisma.user.findFirst({
