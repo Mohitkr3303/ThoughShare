@@ -183,7 +183,7 @@ function TodoClient() {
           <button onClick={handleLogout} className="px-4 py-2 bg-red-500 my-2">
             Logout
           </button>
-          <button onClick={()=> route.push("/test")} className="px-4 py-2 bg-red-500 my-2">
+          <button onClick={()=> route.push("/test")} className="px-4 py-2 mx-3 bg-red-500 my-2">
             Question
           </button>
         </header>
