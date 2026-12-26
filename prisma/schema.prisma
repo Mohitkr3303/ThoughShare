@@ -31,3 +31,15 @@ model Todo {
   author    User     @relation(fields: [authorId], references: [id])
   authorId  Int
 }
+
+// Add this model to your existing prisma/schema.prisma
+model Question {
+  id         Int      @id @default(autoincrement())
+  subject    String
+  chapter    String
+  difficulty String   // easy | medium | hard
+  text       String   @unique
+  options    String[]
+  answer     Int      // index of correct option, 0 to 3
+}
+

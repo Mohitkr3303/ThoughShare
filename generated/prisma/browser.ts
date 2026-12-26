@@ -27,3 +27,8 @@ export type User = Prisma.UserModel
  * 
  */
 export type Todo = Prisma.TodoModel
+/**
+ * Model Question
+ * 
+ */
+export type Question = Prisma.QuestionModel
